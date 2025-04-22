@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @Brandon-Hart88
-- 👀 I’m interested in Pentesting 
+- 👀 I’m interested in Pentesting and AI
 - 🌱 I’m currently learning OSCP
 - 💞️ I’m looking to collaborate on Experince proffessional to improve my skills
 - 📫 How to reach me bhart18@wgu.edu
