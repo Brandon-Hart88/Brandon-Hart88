@@ -1,0 +1,93 @@
+{
+  "default_settings": {
+    "threads": 10,
+    "timeout": 10,
+    "delay": 0,
+    "user_agent": "APIScan/1.0",
+    "verify_ssl": true
+  },
+  "scan_profiles": {
+    "stealth": {
+      "threads": 3,
+      "delay": 2,
+      "timeout": 15,
+      "description": "Slow and stealthy scan to avoid detection"
+    },
+    "fast": {
+      "threads": 20,
+      "delay": 0,
+      "timeout": 5,
+      "description": "Fast scan with aggressive threading"
+    },
+    "thorough": {
+      "threads": 10,
+      "delay": 0.5,
+      "timeout": 30,
+      "description": "Comprehensive scan with moderate speed"
+    }
+  },
+  "custom_endpoints": [
+    "/api/v1/custom",
+    "/internal/api"
+  ],
+  "injection_payloads": {
+    "sql": [
+      "' OR '1'='1",
+      "1' OR '1'='1' --",
+      "admin'--",
+      "' UNION SELECT NULL--"
+    ],
+    "nosql": [
+      "{'$gt': ''}",
+      "{'$ne': null}",
+      "{$where: '1==1'}"
+    ],
+    "xss": [
+      "<script>alert(1)</script>",
+      "<img src=x onerror=alert(1)>",
+      "javascript:alert(1)"
+    ],
+    "template": [
+      "{{7*7}}",
+      "${7*7}",
+      "<%= 7*7 %>"
+    ],
+    "path_traversal": [
+      "../../../etc/passwd",
+      "....//....//....//etc/passwd",
+      "..\\..\\..\\windows\\win.ini"
+    ]
+  },
+  "security_headers": {
+    "required": [
+      "Strict-Transport-Security",
+      "X-Content-Type-Options",
+      "X-Frame-Options",
+      "Content-Security-Policy"
+    ],
+    "recommended": [
+      "X-XSS-Protection",
+      "Referrer-Policy",
+      "Permissions-Policy"
+    ]
+  },
+  "common_ports": [
+    80,
+    443,
+    8080,
+    8443,
+    3000,
+    5000,
+    8000,
+    8888
+  ],
+  "authentication": {
+    "test_credentials": [
+      {"username": "admin", "password": "admin"},
+      {"username": "admin", "password": "password"},
+      {"username": "admin", "password": "123456"},
+      {"username": "test", "password": "test"},
+      {"username": "user", "password": "user"}
+    ]
+  }
+}

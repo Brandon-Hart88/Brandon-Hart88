@@ -1,0 +1,125 @@
+# API Endpoint Wordlist
+# Common API endpoints for enumeration
+
+# Authentication & Authorization
+/api/auth
+/api/login
+/api/logout
+/api/register
+/api/signup
+/api/token
+/api/refresh
+/api/oauth
+/api/sso
+
+# User Management
+/api/users
+/api/user
+/api/profile
+/api/account
+/api/settings
+/api/preferences
+/api/password
+/api/reset
+/api/verify
+/api/activate
+
+# Admin & Management
+/api/admin
+/api/admin/users
+/api/admin/config
+/api/admin/settings
+/api/admin/logs
+/api/management
+/api/console
+/api/dashboard
+
+# Data & Content
+/api/data
+/api/content
+/api/posts
+/api/articles
+/api/comments
+/api/messages
+/api/notifications
+/api/feed
+/api/search
+/api/query
+
+# File Operations
+/api/upload
+/api/download
+/api/files
+/api/documents
+/api/attachments
+/api/media
+/api/images
+
+# E-commerce
+/api/products
+/api/items
+/api/catalog
+/api/cart
+/api/checkout
+/api/orders
+/api/payment
+/api/billing
+/api/invoice
+
+# System & Health
+/api/health
+/api/status
+/api/ping
+/api/version
+/api/info
+/api/metrics
+/api/stats
+/api/debug
+/api/test
+
+# Configuration
+/api/config
+/api/configuration
+/api/env
+/api/environment
+
+# Export & Import
+/api/export
+/api/import
+/api/backup
+/api/restore
+
+# Webhooks & Events
+/api/webhooks
+/api/events
+/api/callbacks
+/api/subscribe
+
+# API Versions
+/api/v1
+/api/v2
+/api/v3
+/v1
+/v2
+/v3
+
+# GraphQL
+/graphql
+/graphiql
+/api/graphql
+
+# Documentation
+/api/docs
+/api/swagger
+/api/openapi
+/docs
+/swagger
+/swagger-ui
+/redoc
+/api-docs
+
+# Development
+/dev
+/test
+/sandbox
+/staging
